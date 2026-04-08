@@ -1,0 +1,28 @@
+{
+  "mcp": {
+    "servers": {
+      "fabric-data-agent": {
+        "command": "python",
+        "args": ["fabric_mcp_server.py"],
+        "cwd": "C:\\path\\to\\openclaw-dataagent",
+        "env": {},
+        "timeout": 180000
+      }
+    }
+  },
+  "channels": {
+    "whatsapp": {
+      "allowFrom": ["+1XXXXXXXXXX"]
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "openrouter/anthropic/claude-haiku-4.5"
+      }
+    }
+  },
+  "env": {
+    "OPENROUTER_API_KEY": "your-openrouter-api-key-here"
+  }
+}
